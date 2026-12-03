@@ -4,48 +4,37 @@
 
 ### Software Engineer · AI Engineering Student
 
-**3+ Years of Programming Experience**
+**プログラミング経験 3年以上**
 
 **Full-Stack Development | AI Systems | Software Engineering**
 
-Building software solutions by combining web development, artificial intelligence, and practical engineering.
+Web開発と人工知能を組み合わせ、実用的なソフトウェアやAIシステムの開発に取り組んでいます。
 
-<p>
-  <a href="https://github.com/tanakaseidy3103">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+[GitHub](https://github.com/tanakaseidy3103)
 
 </div>
 
 ---
 
-## About Me
+## 自己紹介 | About Me
 
-I'm a software developer with **3+ years of programming experience**, including hands-on professional experience in web development.
+HAL名古屋の高度情報学科 AIシステム開発専攻で学びながら、ソフトウェア開発に取り組んでいます。
 
-My background includes developing and maintaining websites, web applications, APIs, and business systems using technologies such as PHP, WordPress, JavaScript, React, TypeScript, and Python.
+プログラミング経験は3年以上あり、Webサイト、Webアプリケーション、API、業務システムの開発・保守に携わってきました。
 
-Throughout my professional experience, I've worked on feature development, WordPress plugin customization, troubleshooting, production issue resolution, website recovery, and system improvements.
+これまでPHP、WordPress、JavaScript、React、TypeScript、Pythonなどを使用し、機能開発、プラグインのカスタマイズ、不具合調査、システム改善、Webサイトの復旧などを経験しています。
 
-Currently, I'm studying **AI Engineering at HAL Nagoya**, expanding my knowledge of artificial intelligence, machine learning, computer vision, robotics, and software engineering.
+現在は、AI、機械学習、コンピュータビジョン、ロボティクスなどの分野について学習・開発を進めています。
 
-I'm particularly interested in building intelligent systems, AI-powered applications, autonomous agents, and scalable software solutions.
+特に、AIエージェント、LLMを活用したアプリケーション、業務自動化、実用的なAIシステムの開発に関心があります。
 
-My goal is to develop technology that connects software engineering and artificial intelligence to solve real-world problems.
+ソフトウェアエンジニアリングと人工知能を組み合わせ、実際の課題を解決できる技術者を目指しています。
 
 ---
 
-## Professional Experience
+## 技術スキル | Technical Skills
 
-### Full-Stack & Web Development
-
-**3+ Years of Programming Experience**
-
-Professional and practical experience developing, maintaining, and improving web applications and websites.
-
-### Backend & Web Technologies
-
+### Backend & Web Development
 - PHP
 - Laravel
 - WordPress
@@ -56,201 +45,48 @@ Professional and practical experience developing, maintaining, and improving web
 - Hono
 
 ### Frontend Development
-
-- HTML5
-- CSS3
-- SCSS
+- HTML5 / CSS3 / SCSS
 - React
 - TypeScript
 - Responsive Web Design
 - UI Implementation
-- JavaScript
 
-### Development & Infrastructure
+### AI & Machine Learning
+- Python
+- Machine Learning
+- Large Language Models (LLMs)
+- AI Agents
+- Ollama
+- Hugging Face
+- OpenCV
+- MediaPipe
 
+### Infrastructure & Tools
 - Docker
 - Cloudflare
 - Cloudflare D1
 - Xserver
-- FTP
-- Web Server Management
-- Deployment & Environment Setup
-- Application Maintenance
-
-### Development & Maintenance Activities
-
-- Developed and maintained websites and web systems.
-- Customized WordPress plugins and existing functionality.
-- Implemented new features and improved existing applications.
-- Integrated APIs and external services.
-- Investigated and resolved production issues.
-- Performed website recovery and troubleshooting.
-- Improved responsive layouts and user interfaces.
-- Worked with existing codebases and development environments.
-
----
-
-## Education
-
-### HAL Nagoya — AI Engineering
-
-**Specialization: AI Systems Development**
-
-Currently studying artificial intelligence and software engineering, with a focus on practical applications.
-
-### Focus Areas
-
-- Artificial Intelligence
-- Machine Learning
-- Python Programming
-- Data Analysis
-- Computer Vision
-- C++ Programming
-- Robotics & IoT
-- Cloud Technologies
-- Software Development
-
----
-
-## Featured Projects
-
-### AI & Intelligent Systems
-
-#### AI-Agent-Builder
-
-A platform that transforms natural language instructions into reusable AI Agent Skills.
-
-- FastAPI
-- Python
-- React
-- TypeScript
-- PostgreSQL
-- Docker
-- Ollama
-- Local LLM Integration
-- Automated Validation & Testing
-
-GitHub: https://github.com/tanakaseidy3103/AI-Agent-Builder
-
-#### AgentWorld
-
-An AI-powered collaborative simulation environment built with Unity, where autonomous agents explore, plan, and build together using local language models.
-
-- Unity 6
-- C#
-- Python
-- Ollama
-- Meta Llama
-- AI Agents
-- Multi-Agent Collaboration
-
-GitHub: https://github.com/tanakaseidy3103/AgentWorld
-
-### Data & AI Applications
-
-#### AI Operations Copilot
-
-An AI-powered business analytics prototype focused on data processing, anomaly detection, forecasting, and business insights.
-
-- Python
-- Machine Learning
-- Scikit-learn
-- PostgreSQL
-- Power BI
-- Data Analysis
-
-GitHub: https://github.com/tanakaseidy3103
-
-### Robotics & Embedded Systems
-
-#### LEGO SPIKE Robotics
-
-A Python-based robotics project involving autonomous movement, sensor integration, and feedback-based control.
-
-- Python
-- LEGO SPIKE Prime
-- Sensors
-- Feedback Control
-- Robotics
-
-GitHub: https://github.com/tanakaseidy3103/LEGO-SPIKE-Robotics
-
----
-
-## Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="45"/>
-</p>
-
-### Frameworks & Libraries
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="45"/>
-</p>
-
-### AI & Data
-
-- Artificial Intelligence
-- Machine Learning
-- AI Agents
-- Large Language Models (LLMs)
-- Ollama
-- OpenCV
-- MediaPipe
-- Data Analysis
-- Scikit-learn
-
-### Tools & Platforms
-
 - Git & GitHub
-- Docker
 - Linux
 - PostgreSQL
-- Cloudflare
-- Unity
-- Raspberry Pi
-- Power BI
 
 ---
 
-## Certifications & Achievements
+## 実務経験 | Professional Experience
 
-- J.TEST — Pre-Level B 
-- Spring School International — Advanced English Course
+### Full-Stack & Web Development
 
----
+**プログラミング経験 3年以上**
 
-## Current Focus
+WebサイトやWebアプリケーションの開発・保守・改善に関する実務経験。
 
-- Building reliable AI-powered applications.
-- Developing autonomous AI agent systems.
-- Improving backend architecture and API design.
-- Studying algorithms and data structures.
-- Exploring cloud infrastructure and distributed systems.
-- Combining artificial intelligence with real-world applications.
-
----
-
-## Connect With Me
-
-<p>
-  <a href="https://github.com/tanakaseidy3103">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-**Interested in Software Engineering, AI Engineering, Full-Stack Development, and building innovative technology.**
+### 主な業務・開発経験
+- Webサイト・Webシステムの開発および保守
+- PHP / WordPressを使用した機能開発
+- WordPressプラグインのカスタマイズ
+- React / TypeScriptを使用したフロントエンド開発
+- REST APIおよびLINE API連携
+- 不具合調査・修正・トラブルシューティング
+- 本番環境の問題対応・Webサイト復旧
+- DockerやCloudflareを使用した開発環境構築
+- 既存システムの改善・機能追加
